@@ -3,7 +3,7 @@ import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 
 class AIService {
-  static const String _apiKey = 'AIzaSyA1Nk3u_T2TcGo0pwDyTQsJMuezBBRrMeY';
+  static const String _apiKey = 'YOUR API KEY';
   static const String _baseUrl =
       'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent';
 
